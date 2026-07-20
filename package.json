@@ -1,0 +1,23 @@
+{
+  "name": "cronjob-amazon",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "scraper": "node src/app.js",
+    "build": "npx playwright install chromium",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "playwright": "^1.61.1",
+    "winston": "^3.19.0",
+    "ws": "^8.21.1"
+  }
+}
